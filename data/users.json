@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "email": "admin@twitter.com",
+    "password": "admin123",
+    "role": "admin",
+    "banned": false,
+    "created_at": "2026-01-01T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "username": "joao_silva",
+    "email": "joao@example.com",
+    "password": "senha123",
+    "role": "user",
+    "banned": false,
+    "created_at": "2026-01-05T10:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "username": "maria_santos",
+    "email": "maria@example.com",
+    "password": "senha123",
+    "role": "user",
+    "banned": false,
+    "created_at": "2026-01-10T10:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "username": "pedro_oliveira",
+    "email": "pedro@example.com",
+    "password": "senha123",
+    "role": "user",
+    "banned": false,
+    "created_at": "2026-01-15T10:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "username": "ana_costa",
+    "email": "ana@example.com",
+    "password": "senha123",
+    "role": "user",
+    "banned": false,
+    "created_at": "2026-01-20T10:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "username": "carlos_ferreira",
+    "email": "carlos@example.com",
+    "password": "senha123",
+    "role": "user",
+    "banned": false,
+    "created_at": "2026-02-01T10:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "username": "lucia_martins",
+    "email": "lucia@example.com",
+    "password": "senha123",
+    "role": "user",
+    "banned": false,
+    "created_at": "2026-02-05T10:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "username": "rui_gomes",
+    "email": "rui@example.com",
+    "password": "senha123",
+    "role": "user",
+    "banned": false,
+    "created_at": "2026-02-10T10:00:00.000Z"
+  },
+  {
+    "id": 9,
+    "username": "sofia_alves",
+    "email": "sofia@example.com",
+    "password": "senha123",
+    "role": "user",
+    "banned": false,
+    "created_at": "2026-02-15T10:00:00.000Z"
+  },
+  {
+    "id": 10,
+    "username": "tiago_rocha",
+    "email": "tiago@example.com",
+    "password": "senha123",
+    "role": "user",
+    "banned": false,
+    "created_at": "2026-02-20T10:00:00.000Z"
+  },
+  {
+    "id": 11,
+    "username": "leo",
+    "email": "leo@gmail.com",
+    "password": "$2b$10$3G.QWjuLBI646NorX0iRsefZZ2/FBzNuITlxYsUkedQI76iZuFoAW",
+    "role": "user",
+    "banned": false,
+    "created_at": "2026-05-28T22:02:43.456Z"
+  },
+  {
+    "id": 12,
+    "username": "nuno",
+    "email": "nuno@gmail.com",
+    "password": "$2b$10$hlH6PhvaLDPNzZ79ItIEnuw13YBc2PBcyG3/fFZk4.ovTUJtnve8m",
+    "role": "user",
+    "banned": false,
+    "created_at": "2026-06-02T08:30:38.321Z"
+  }
+]
